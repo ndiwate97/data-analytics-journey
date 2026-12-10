@@ -41,12 +41,12 @@ flowchart LR
 
 | Phase                  | Topics                                 | Learning log                     |     Status     |
 | :--------------------- | :------------------------------------- | :------------------------------- | :------------: |
-| 🐍 Python Fundamentals | Basics to strings done. Lists next     | [Python log](01-Python/README.md) | 🟡 In progress |
+| 🐍 Python Fundamentals | Basics to strings done. Lists next     | [Python log](01-Python/README.md) |      🟡       |
 | 🔢 NumPy               | Arrays, calculations                   | Coming soon                      | ⬜ Not started |
 | 🐼 Pandas              | Cleaning, transforming, analysing data | Coming soon                      | ⬜ Not started |
 | 📉 Visualisation       | Matplotlib, Seaborn                    | Coming soon                      | ⬜ Not started |
 | 📐 Statistics          | Descriptive stats, probability         | Coming soon                      | ⬜ Not started |
-| 🗄️ SQL               | Queries, joins, aggregations           | Coming soon                      | ⬜ Not started |
+| 🗄️ SQL               | Queries, joins, aggregations           | [SQL log](02-SQL\README.md)       |       🟡       |
 | 📊 Power BI            | Dashboards, DAX basics                 | Coming soon                      | ⬜ Not started |
 
 **Legend:** ✅ Done &nbsp;|&nbsp; 🟡 In progress &nbsp;|&nbsp; ⬜ Not started
@@ -88,7 +88,10 @@ data-analytics-journey/
 │   ├── Basics/
 │   ├── NumPy-Pandas/
 │   └── Visualisation/
-├── 02-SQL/
+├──02-SQL/
+│	├── README.md            ← SQL learning log    
+│	├── 00-Setup/
+│	└── datasets/              
 ├── 03-PowerBI/
 └── projects/
     └── shop-profit-calculator/
